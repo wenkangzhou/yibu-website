@@ -132,6 +132,14 @@
         "title": "Flag Football",
         "desc": "Started learning and practicing with classmates this semester"
       },
+      "swimming": {
+        "title": "Swimming",
+        "desc": "Practicing kicks with a kickboard"
+      },
+      "jumpRope": {
+        "title": "Jump Rope",
+        "desc": "Practicing two-foot jumps on the track"
+      },
       "trailRunning": {
         "title": "Trail Running",
         "desc": "Running under the sun"
@@ -143,6 +151,10 @@
       "cycling": {
         "title": "Riding a Bike",
         "desc": "No more training wheels!"
+      },
+      "cyclingPath": {
+        "title": "Cycling on the Path",
+        "desc": "Out for a ride on my orange bike"
       },
       "runningRace": {
         "title": "2km Family Run",

@@ -132,6 +132,14 @@
         "title": "腰旗橄榄球",
         "desc": "这个学期开始学习，和同学一起练习"
       },
+      "swimming": {
+        "title": "游泳",
+        "desc": "扶着浮板练习打腿"
+      },
+      "jumpRope": {
+        "title": "跳绳",
+        "desc": "在操场练习双脚跳"
+      },
       "trailRunning": {
         "title": "越野跑",
         "desc": "阳光下的奔跑"
@@ -143,6 +151,10 @@
       "cycling": {
         "title": "骑自行车",
         "desc": "已经拆掉辅助轮啦"
+      },
+      "cyclingPath": {
+        "title": "步道骑行",
+        "desc": "骑着橙色自行车出发"
       },
       "runningRace": {
         "title": "两公里亲子跑",
